@@ -1,0 +1,332 @@
+[
+  {
+    "id": "1",
+    "name": "张伟",
+    "title": "总经理",
+    "superiorId": null,
+    "tags": [
+      "管理层",
+      "高管"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "李娜",
+    "title": "技术总监",
+    "superiorId": "1",
+    "tags": [
+      "技术部",
+      "高管"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "王强",
+    "title": "财务总监",
+    "superiorId": "1",
+    "tags": [
+      "财务部",
+      "高管"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "赵敏",
+    "title": "开发主管",
+    "superiorId": "2",
+    "tags": [
+      "技术部",
+      "研发"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "刘洋",
+    "title": "设计主管",
+    "superiorId": "2",
+    "tags": [
+      "技术部",
+      "设计"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "陈静",
+    "title": "人力资源经理",
+    "superiorId": "1",
+    "tags": [
+      "人事部"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "杨磊",
+    "title": "高级开发工程师",
+    "superiorId": "4",
+    "tags": [
+      "技术部",
+      "研发"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "黄芳",
+    "title": "初级开发工程师",
+    "superiorId": "4",
+    "tags": [
+      "技术部",
+      "研发"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "周涛",
+    "title": "会计",
+    "superiorId": "3",
+    "tags": [
+      "财务部"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "吴秀英",
+    "title": "招聘专员",
+    "superiorId": "6",
+    "tags": [
+      "人事部"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "徐鹏",
+    "title": "实习生",
+    "superiorId": "7",
+    "tags": [
+      "技术部",
+      "实习"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "孙丽",
+    "title": "实习生",
+    "superiorId": "8",
+    "tags": [
+      "技术部",
+      "实习"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "马超",
+    "title": "用户体验设计师",
+    "superiorId": "5",
+    "tags": [
+      "设计"
+    ]
+  },
+  {
+    "id": "14",
+    "name": "朱婷",
+    "title": "界面设计师",
+    "superiorId": "5",
+    "tags": [
+      "设计"
+    ]
+  },
+  {
+    "id": "15",
+    "name": "胡军",
+    "title": "审计",
+    "superiorId": "3",
+    "tags": [
+      "财务部"
+    ]
+  },
+  {
+    "id": "16",
+    "name": "郭华",
+    "title": "运维工程师",
+    "superiorId": "2",
+    "tags": [
+      "技术部",
+      "运维"
+    ]
+  },
+  {
+    "id": "17",
+    "name": "何平",
+    "title": "系统管理员",
+    "superiorId": "16",
+    "tags": [
+      "技术部",
+      "运维"
+    ]
+  },
+  {
+    "id": "18",
+    "name": "林燕",
+    "title": "客服主管",
+    "superiorId": "1",
+    "tags": [
+      "客服部"
+    ]
+  },
+  {
+    "id": "19",
+    "name": "罗刚",
+    "title": "客服专员",
+    "superiorId": "18",
+    "tags": [
+      "客服部"
+    ]
+  },
+  {
+    "id": "20",
+    "name": "梁红",
+    "title": "客服专员",
+    "superiorId": "18",
+    "tags": [
+      "客服部"
+    ]
+  },
+  {
+    "id": "21",
+    "name": "宋杰",
+    "title": "市场主管",
+    "superiorId": "1",
+    "tags": [
+      "市场部"
+    ]
+  },
+  {
+    "id": "22",
+    "name": "唐芳",
+    "title": "内容运营",
+    "superiorId": "21",
+    "tags": [
+      "市场部"
+    ]
+  },
+  {
+    "id": "23",
+    "name": "韩梅",
+    "title": "SEO专员",
+    "superiorId": "21",
+    "tags": [
+      "市场部"
+    ]
+  },
+  {
+    "id": "24",
+    "name": "冯斌",
+    "title": "数据分析师",
+    "superiorId": "2",
+    "tags": [
+      "技术部",
+      "数据"
+    ]
+  },
+  {
+    "id": "25",
+    "name": "董雪",
+    "title": "数据科学家",
+    "superiorId": "24",
+    "tags": [
+      "技术部",
+      "数据"
+    ]
+  },
+  {
+    "id": "26",
+    "name": "程龙",
+    "title": "实习生",
+    "superiorId": "11",
+    "tags": [
+      "技术部",
+      "实习"
+    ]
+  },
+  {
+    "id": "27",
+    "name": "曹丹",
+    "title": "实习生",
+    "superiorId": "12",
+    "tags": [
+      "技术部",
+      "实习"
+    ]
+  },
+  {
+    "id": "28",
+    "name": "袁媛",
+    "title": "初级设计师",
+    "superiorId": "13",
+    "tags": [
+      "设计"
+    ]
+  },
+  {
+    "id": "29",
+    "name": "邓辉",
+    "title": "初级设计师",
+    "superiorId": "14",
+    "tags": [
+      "设计"
+    ]
+  },
+  {
+    "id": "30",
+    "name": "许磊",
+    "title": "销售主管",
+    "superiorId": "1",
+    "tags": [
+      "销售部"
+    ]
+  },
+  {
+    "id": "31",
+    "name": "傅佳",
+    "title": "销售代表",
+    "superiorId": "30",
+    "tags": [
+      "销售部"
+    ]
+  },
+  {
+    "id": "32",
+    "name": "沈涛",
+    "title": "销售代表",
+    "superiorId": "30",
+    "tags": [
+      "销售部"
+    ]
+  },
+  {
+    "id": "33",
+    "name": "曾颖",
+    "title": "法务顾问",
+    "superiorId": "1",
+    "tags": [
+      "法务部"
+    ]
+  },
+  {
+    "id": "34",
+    "name": "彭亮",
+    "title": "法务助理",
+    "superiorId": "33",
+    "tags": [
+      "法务部"
+    ]
+  },
+  {
+    "id": "35",
+    "name": "吕慧",
+    "title": "行政主管",
+    "superiorId": "1",
+    "tags": [
+      "行政部"
+    ]
+  }
+]

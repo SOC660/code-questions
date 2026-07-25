@@ -1,0 +1,34 @@
+{
+  "name": "newtree",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Personnel Management System",
+  "scripts": {
+    "seed": "node --import ts-node/esm seed.ts",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:mock": "concurrently \"npm run dev:server:mock\" \"npm run dev:client\"",
+    "dev:server": "node --import ts-node/esm src/server.ts",
+    "dev:server:mock": "node --import ts-node/esm src/server.ts --mock",
+    "dev:client": "vite",
+    "build": "tsc && vite build"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "@types/pg": "^8.10.9",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "vite": "^5.0.12",
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.2"
+  },
+  "ts-node": {
+    "project": "tsconfig.server.json"
+  }
+}
